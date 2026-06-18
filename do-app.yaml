@@ -1,0 +1,12 @@
+name: hasnain-portfolio
+region: nyc
+static_sites:
+- name: frontend
+  build_command: npm run build
+  environment_slug: node-js
+  github:
+    branch: main
+    repo: hzurduseries/portfolio # Replace with your actual GitHub repo
+  output_dir: dist
+  routes:
+  - path: /
